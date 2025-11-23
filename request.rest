@@ -1,0 +1,6 @@
+POST http://localhost:3000/api/send-to
+Content-Type: application/json
+
+{
+  "message": "Nama saya dimas ardiminda saya adalah seorang developer web"
+}
