@@ -1,4 +1,4 @@
-POST http://localhost:3000/api/send-to
+POST https://optimize-thesis.vercel.app/api/send-to
 Content-Type: application/json
 
 {

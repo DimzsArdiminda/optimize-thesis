@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 const ai = new GoogleGenAI({
   apiKey:
-    process.env.GOOGLE_AI_API_KEY || "AIzaSyBkoTZeyf1k8c47lSw_mbOV61PG2V4aHBM",
+    process.env.GOOGLE_AI_API_KEY || "",
 });
 
 export async function POST(request: NextRequest) {
